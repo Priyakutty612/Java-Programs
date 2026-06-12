@@ -1,0 +1,36 @@
+//--Arithmetic operator--//
+//package operator;
+//
+//public class Operator {
+//	public static void main(String[]args) {
+//int a=10;
+//int b=5;
+//System.out.println(a+b);
+//System.out.println(a-b);
+//System.out.println(a*b);
+//System.out.println(a/b);
+//}
+//}
+//--Relational--//
+//public class Operator{
+//	public static void main(String[]args) {
+//int a=10;
+//int b=5;
+//System.out.println(a==b);
+//System.out.println(a!=b);
+//System.out.println(a>b);
+//System.out.println(a<b);
+//}
+//}
+//--Logical operator--//
+
+public class Operator{
+	public static void main(String[]args) {
+int a=10;
+int b=5;
+System.out.println(a&&b);
+System.out.println(a!=b);
+System.out.println(a||b);
+}
+}
+
